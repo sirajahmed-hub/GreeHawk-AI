@@ -22,7 +22,6 @@ Final-year project, BS Computer Science, FAST-NUCES Karachi (2025–2026).
 - **Mission Planner tab** in `dashboard.py` (details below)
 - **Admin panel:** the Admin Map, which shows every saved cleanup mission and its status
 - **Dataset annotation** in Roboflow
-- **Route benchmark** in [`route-benchmark/`](route-benchmark/)
 
 **Teammates:** the detection pipeline (`detect.py`), the Cloudinary and Firebase storage, the Gemini recyclability guide, and the rest of the dashboard.
 
