@@ -1,0 +1,8 @@
+__pycache__/
+.env
+firebase_key.json
+detec.py
+offline_data/
+~$*.docx
+*.tmp
+.streamlit/secrets.toml

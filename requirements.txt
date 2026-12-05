@@ -1,0 +1,21 @@
+# ── Firebase ──────────────────────────────────────────────────────────────────
+firebase-admin>=6.2.0       # Admin SDK (Realtime DB read/write, delete)
+pyrebase4>=4.7.1            # Auth (login/signup) in dashboard.py
+
+# ── Cloudinary ────────────────────────────────────────────────────────────────
+cloudinary>=1.36.0          # Image upload & CDN URLs
+
+# ── Dashboard & UI ────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+plotly>=5.18.0              # Charts in Statistics tab
+pydeck>=0.8.0               # (imported but swapped for Leaflet; kept for safety)
+
+# ── Data ──────────────────────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+
+# ── HTTP & AI ─────────────────────────────────────────────────────────────────
+requests>=2.31.0            # Gemini API calls in dashboard.py
+
+# ── Environment ───────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0        # .env loading in both files
