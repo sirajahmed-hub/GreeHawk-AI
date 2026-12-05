@@ -3,7 +3,6 @@
 **Drone-based trash detection, recyclability guidance and cleanup mission planning.**
 
 Final-year project, BS Computer Science, FAST-NUCES Karachi (2025–2026).
-A three-person team project by **Siraj Ahmed**, **Hamza Rashid** and **[third teammate's name]**.
 
 ---
 
